@@ -1,0 +1,130 @@
+{
+  "001": {
+    "pdf": "/root/src/ebola/upstream/BDBV2026-Data/data/insp_sitrep/raw/SitRep_MVE_001-2026.pdf",
+    "pages": 7,
+    "text_chars": 12341,
+    "text_extractable": true,
+    "report_date": "2026-05-14",
+    "date_source": "pdf_text",
+    "gold_rows": 16
+  },
+  "002": {
+    "pdf": "/root/src/ebola/upstream/BDBV2026-Data/data/insp_sitrep/raw/SitRep_MVE_002-2026.pdf",
+    "pages": 6,
+    "text_chars": 12696,
+    "text_extractable": true,
+    "report_date": "2026-05-17",
+    "date_source": "pdf_text",
+    "gold_rows": 4
+  },
+  "004": {
+    "pdf": "/root/src/ebola/upstream/BDBV2026-Data/data/insp_sitrep/raw/SitRep_MVE_004-2026.pdf",
+    "pages": 7,
+    "text_chars": 15346,
+    "text_extractable": true,
+    "report_date": "2026-05-18",
+    "date_source": "majority_offset_override",
+    "pdf_text_date": "2026-05-19",
+    "note": "PDF header disagrees with the majority-offset chain; gold banner values confirm the derived date.",
+    "gold_rows": 73
+  },
+  "005": {
+    "pdf": "/root/src/ebola/upstream/BDBV2026-Data/data/insp_sitrep/raw/SitRep_MVE_005-2026.pdf",
+    "pages": 7,
+    "text_chars": 16581,
+    "text_extractable": true,
+    "report_date": "2026-05-19",
+    "date_source": "pdf_text",
+    "gold_rows": 83
+  },
+  "006": {
+    "pdf": "/root/src/ebola/upstream/BDBV2026-Data/data/insp_sitrep/raw/SitRep_MVE_006-2026.pdf",
+    "pages": 11,
+    "text_chars": 91378,
+    "text_extractable": true,
+    "report_date": "2026-05-20",
+    "date_source": "pdf_text",
+    "gold_rows": 157
+  },
+  "007": {
+    "pdf": "/root/src/ebola/upstream/BDBV2026-Data/data/insp_sitrep/raw/SitRep_MVE_007-2026.pdf",
+    "pages": 12,
+    "text_chars": 0,
+    "text_extractable": false,
+    "report_date": "2026-05-21",
+    "date_source": "interpolated",
+    "gold_rows": 171
+  },
+  "008": {
+    "pdf": "/root/src/ebola/upstream/BDBV2026-Data/data/insp_sitrep/raw/SitRep_MVE_008-2026.pdf",
+    "pages": 12,
+    "text_chars": 0,
+    "text_extractable": false,
+    "report_date": "2026-05-22",
+    "date_source": "interpolated",
+    "gold_rows": 193
+  },
+  "009": {
+    "pdf": "/root/src/ebola/upstream/BDBV2026-Data/data/insp_sitrep/raw/SitRep_MVE_009-2026.pdf",
+    "pages": 13,
+    "text_chars": 0,
+    "text_extractable": false,
+    "report_date": "2026-05-23",
+    "date_source": "interpolated",
+    "gold_rows": 198
+  },
+  "010": {
+    "pdf": "/root/src/ebola/upstream/BDBV2026-Data/data/insp_sitrep/raw/SitRep_MVE_010-2026.pdf",
+    "pages": 9,
+    "text_chars": 0,
+    "text_extractable": false,
+    "report_date": "2026-05-24",
+    "date_source": "interpolated",
+    "gold_rows": 182
+  },
+  "011": {
+    "pdf": "/root/src/ebola/upstream/BDBV2026-Data/data/insp_sitrep/raw/SitRep_MVE_011-2026.pdf",
+    "pages": 9,
+    "text_chars": 0,
+    "text_extractable": false,
+    "report_date": "2026-05-25",
+    "date_source": "interpolated",
+    "gold_rows": 128
+  },
+  "012": {
+    "pdf": "/root/src/ebola/upstream/BDBV2026-Data/data/insp_sitrep/raw/SitRep_MVE_012-2026_v2.pdf",
+    "pages": 8,
+    "text_chars": 15284,
+    "text_extractable": true,
+    "report_date": "2026-05-26",
+    "date_source": "pdf_text",
+    "gold_rows": 160
+  },
+  "013": {
+    "pdf": "/root/src/ebola/upstream/BDBV2026-Data/data/insp_sitrep/raw/SitRep_MVE_013-2026.pdf",
+    "pages": 9,
+    "text_chars": 22873,
+    "text_extractable": true,
+    "report_date": "2026-05-27",
+    "date_source": "pdf_text",
+    "gold_rows": 181
+  },
+  "014": {
+    "pdf": "/root/src/ebola/upstream/BDBV2026-Data/data/insp_sitrep/raw/SitRep_MVE_014-2026.pdf",
+    "pages": 9,
+    "text_chars": 0,
+    "text_extractable": false,
+    "report_date": "2026-05-28",
+    "date_source": "interpolated",
+    "gold_rows": 119
+  },
+  "015": {
+    "pdf": "/root/src/ebola/upstream/BDBV2026-Data/data/insp_sitrep/raw/SitRep_MVE_015-2026.pdf",
+    "pages": 10,
+    "text_chars": 25795,
+    "text_extractable": true,
+    "report_date": "2026-05-29",
+    "date_source": "pdf_text",
+    "gold_rows": 221
+  }
+}

@@ -1,0 +1,17 @@
+metric,nom,date,value
+contacts_seen,Mongbalu,2026-05-14,ND
+cumulative_confirmed_cases,Mongbalu,2026-05-14,0
+cumulative_confirmed_deaths,Mongbalu,2026-05-14,ND
+cumulative_contacts_isolated,Mongbalu,2026-05-14,ND
+cumulative_contacts_traced,Mongbalu,2026-05-14,82
+cumulative_suspected_cases,Mongbalu,2026-05-14,ND
+cumulative_suspected_deaths,Mongbalu,2026-05-14,57
+national_cumulative_confirmed_cases,DRC,2026-05-14,8
+national_cumulative_confirmed_deaths,DRC,2026-05-14,4
+national_cumulative_suspected_cases,DRC,2026-05-14,246
+national_cumulative_suspected_deaths,DRC,2026-05-14,ND
+new_confirmed_cases,Mongbalu,2026-05-14,0
+new_contacts_isolated,Mongbalu,2026-05-14,ND
+new_contacts_listed,Mongbalu,2026-05-14,82
+new_suspected_cases,Mongbalu,2026-05-14,ND
+new_suspected_deaths,Mongbalu,2026-05-14,57

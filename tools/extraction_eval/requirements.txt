@@ -1,0 +1,7 @@
+# Extra dependencies for tools/extraction_eval (not needed by the rest of
+# the repo's tooling). System requirement: poppler-utils (pdftotext,
+# pdftoppm, pdfinfo).
+anthropic>=0.100        # AnthropicAdapter (reads ANTHROPIC_API_KEY / ambient creds)
+pillow>=10              # agentic zoom crops, error-browser band crops
+pdfplumber>=0.11        # --input-mode code, error-browser source location
+google-genai>=1.50      # GeminiAdapter only; optional otherwise

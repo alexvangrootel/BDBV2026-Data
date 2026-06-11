@@ -167,3 +167,32 @@ def test_mock_run_and_score_sitrep_015(tmp_path):
     # row, and one ND-vs-0 value error
     assert (t["tp"], t["fp"], t["fn"], t["val_ok"]) == (220, 1, 1, 219), t
     assert s["evidence_coverage"] == 1.0
+
+
+# ---------------------------------------------------------------------------
+# Provenance guard
+# ---------------------------------------------------------------------------
+
+def test_no_internal_mechanism_strings_in_tree():
+    """tools/extraction_eval must never carry provider-internal request
+    extensions or references to internal-only wrapper modules. This breaks
+    mechanically if a migration/copy ever drags them along.
+
+    Needles are built by concatenation so this test never matches itself.
+    """
+    needles = [
+        "ts_" + "interventions",
+        "anthropic_" + "internal",
+        "internal" + "_only",
+        "EBOLA_EVAL_ALLOW" + "_SKIP_TS",
+    ]
+    tree = REPO_ROOT / "tools" / "extraction_eval"
+    leaks = []
+    for p in sorted(tree.rglob("*")):
+        if not p.is_file() or "__pycache__" in p.parts or "results" in p.parts:
+            continue
+        text = p.read_text(encoding="utf-8", errors="ignore")
+        for needle in needles:
+            if needle in text:
+                leaks.append(f"{p.relative_to(REPO_ROOT)}: {needle!r}")
+    assert not leaks, "internal-only mechanism leaked into the tree:\n" + "\n".join(leaks)

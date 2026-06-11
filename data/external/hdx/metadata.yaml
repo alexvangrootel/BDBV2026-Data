@@ -1,0 +1,32 @@
+source: "OCHA Democratic Republic of the Congo (DRC) — Cas et décès d'Ebola (consolidated daily feed) via the Humanitarian Data Exchange (HDX)"
+citation: "OCHA DRC (2026). République démocratique du Congo: cas et décès d'Ebola — drc_ebola_cases_consolidated.csv. Humanitarian Data Exchange. Resource last modified 2026-06-10."
+source_url: "https://data.humdata.org/dataset/republique-democratique-du-congo-cas-et-deces-d-ebola"
+retrieved_on: "2026-06-11"
+license: "Creative Commons Attribution International (CC BY); attribute OCHA DRC / HDX."
+contact: "hdx@un.org"
+runtime: none
+status: archive
+notes: |
+  Pinned snapshot of the HDX resource drc_ebola_cases_consolidated.csv
+  (resource id d90385d3-5339-4a3f-ac63-2699361edbe0), fetched 2026-06-11;
+  upstream resource last_modified 2026-06-10T11:39:34Z. 437 data rows.
+
+  Long format, one row per (zone, date, measure, classification):
+    location_code   OCHA admin3 pcode (= shapefile ZSCode), admin level 3 only
+    reference_date  2026-05-19 .. 2026-06-08 (8 snapshot dates)
+    measure         cases | deaths | contacts
+    case_classification  confirmed | suspected | probable | recovered | contacts
+    time_period     cumulative (all rows)
+
+  Known quirks handled by tools/reconcile_hdx.py:
+    - 10 zone rows carry a BLANK location_code (Aungba, Beni, Damas, Gety,
+      Komanda, Lita, Logo, Mambasa, Mangala, Rimba); they are recovered by
+      resolving location_name through data/zone_crosswalk.csv (note HDX spells
+      "Gety" where the shapefile canonical Nom is "Gethy").
+    - One catch-all row label, "Autres ZS (données non ventilées)", is not a
+      health zone and is excluded from per-zone joins.
+    - No national/admin0 rows: national_* repo vectors cannot be reconciled
+      against this feed.
+
+  Consumed by tools/reconcile_hdx.py (reconciliation only); NOT part of the
+  GeoJSON build or the QA vector contract.

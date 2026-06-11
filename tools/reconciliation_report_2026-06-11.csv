@@ -1,0 +1,60 @@
+classification,metric,zone,pcode,date,repo_value,hdx_value,delta,note
+value-differs,cumulative_confirmed_cases,Bunia,CD5402ZS02,2026-05-20,11,5,6,
+value-differs,cumulative_confirmed_cases,Nyakunde,CD5402ZS05,2026-05-20,5,3,2,
+value-differs,cumulative_confirmed_cases,Rwampara,CD5402ZS06,2026-05-20,24,3,21,
+value-differs,cumulative_confirmed_cases,Bambu,CD5405ZS01,2026-05-24,2,0,2,
+value-differs,cumulative_confirmed_cases,Mongbalu,CD5405ZS10,2026-05-20,13,0,13,
+date-gap,cumulative_confirmed_cases,Karisimbi,CD6101ZS02,2026-05-24,,0,,no repo observation on this HDX date
+date-gap,cumulative_confirmed_cases,Karisimbi,CD6101ZS02,2026-05-25,,0,,no repo observation on this HDX date
+date-gap,cumulative_confirmed_cases,Kyondo,CD6107ZS03,2026-05-24,,0,,no repo observation on this HDX date
+date-gap,cumulative_confirmed_cases,Kyondo,CD6107ZS03,2026-05-27,,0,,no repo observation on this HDX date; nearest earlier repo: 1 on 2026-05-26
+value-differs,cumulative_confirmed_cases,Miti-Murhesa,CD6202ZS04,2026-06-08,1,3,-2,
+hdx-missing,cumulative_confirmed_cases,Fataki,CD5405ZS04,2026-05-27,0,,,zone absent from the HDX feed for this metric; latest repo value quoted
+hdx-missing,cumulative_confirmed_cases,Tchomia,CD5405ZS13,2026-06-09,2,,,zone absent from the HDX feed for this metric; latest repo value quoted
+hdx-missing,cumulative_confirmed_cases,Manguredjipa,CD6105ZS05,2026-05-30,0,,,zone absent from the HDX feed for this metric; latest repo value quoted
+value-differs,cumulative_suspected_cases,Bunia,CD5402ZS02,2026-05-20,125,35,90,
+value-differs,cumulative_suspected_cases,Nyakunde,CD5402ZS05,2026-05-20,28,9,19,
+value-differs,cumulative_suspected_cases,Rwampara,CD5402ZS06,2026-05-20,179,25,154,
+value-differs,cumulative_suspected_cases,Bambu,CD5405ZS01,2026-05-20,2,1,1,
+value-differs,cumulative_suspected_cases,Mongbalu,CD5405ZS10,2026-05-20,317,8,309,
+date-gap,cumulative_suspected_cases,Karisimbi,CD6101ZS02,2026-05-24,,0,,no repo observation on this HDX date
+date-gap,cumulative_suspected_cases,Kalunguta,CD6107ZS01,2026-05-24,,0,,no repo observation on this HDX date
+date-gap,cumulative_suspected_cases,Kyondo,CD6107ZS03,2026-05-24,,0,,no repo observation on this HDX date
+value-differs,cumulative_suspected_cases,Katwa,CD6110ZS02,2026-05-24,0,13,-13,
+hdx-missing,cumulative_suspected_cases,Gethy,CD5402ZS03,2026-05-30,3,,,zone absent from the HDX feed for this metric; latest repo value quoted
+hdx-missing,cumulative_suspected_cases,Mambasa,CD5403ZS02,2026-05-26,5,,,zone absent from the HDX feed for this metric; latest repo value quoted
+hdx-missing,cumulative_suspected_cases,Damas,CD5405ZS02,2026-05-30,1,,,zone absent from the HDX feed for this metric; latest repo value quoted
+hdx-missing,cumulative_suspected_cases,Fataki,CD5405ZS04,2026-05-26,1,,,zone absent from the HDX feed for this metric; latest repo value quoted
+hdx-missing,cumulative_suspected_cases,Jiba,CD5405ZS05,2026-05-30,2,,,zone absent from the HDX feed for this metric; latest repo value quoted
+hdx-missing,cumulative_suspected_cases,Rimba,CD5407ZS07,2026-05-26,14,,,zone absent from the HDX feed for this metric; latest repo value quoted
+hdx-missing,cumulative_suspected_cases,Oicha,CD6107ZS06,2026-05-30,0,,,zone absent from the HDX feed for this metric; latest repo value quoted
+date-gap,cumulative_confirmed_deaths,Bambu,CD5405ZS01,2026-05-20,,0,,no repo observation on this HDX date
+date-gap,cumulative_confirmed_deaths,Nizi,CD5405ZS11,2026-05-25,,0,,no repo observation on this HDX date; nearest earlier repo: 0 on 2026-05-24
+date-gap,cumulative_confirmed_deaths,Aru,CD5409ZS04,2026-05-24,,0,,no repo observation on this HDX date
+date-gap,cumulative_confirmed_deaths,Aru,CD5409ZS04,2026-05-25,,0,,no repo observation on this HDX date
+date-gap,cumulative_confirmed_deaths,Aru,CD5409ZS04,2026-05-27,,0,,no repo observation on this HDX date
+date-gap,cumulative_confirmed_deaths,Goma,CD6101ZS01,2026-05-19,,0,,no repo observation on this HDX date
+date-gap,cumulative_confirmed_deaths,Karisimbi,CD6101ZS02,2026-05-24,,0,,no repo observation on this HDX date
+date-gap,cumulative_confirmed_deaths,Karisimbi,CD6101ZS02,2026-05-25,,0,,no repo observation on this HDX date
+date-gap,cumulative_confirmed_deaths,Kyondo,CD6107ZS03,2026-05-24,,0,,no repo observation on this HDX date
+date-gap,cumulative_confirmed_deaths,Butembo,CD6110ZS01,2026-05-19,,0,,no repo observation on this HDX date
+date-gap,cumulative_confirmed_deaths,Katwa,CD6110ZS02,2026-05-19,,0,,no repo observation on this HDX date
+date-gap,cumulative_confirmed_deaths,Katwa,CD6110ZS02,2026-05-20,,0,,no repo observation on this HDX date
+hdx-missing,cumulative_confirmed_deaths,Jiba,CD5405ZS05,2026-05-30,0,,,zone absent from the HDX feed for this metric; latest repo value quoted
+hdx-missing,cumulative_confirmed_deaths,Tchomia,CD5405ZS13,2026-06-09,0,,,zone absent from the HDX feed for this metric; latest repo value quoted
+value-differs,cumulative_suspected_deaths,Bunia,CD5402ZS02,2026-05-20,31,8,23,
+value-differs,cumulative_suspected_deaths,Nyakunde,CD5402ZS05,2026-05-20,5,0,5,
+value-differs,cumulative_suspected_deaths,Rwampara,CD5402ZS06,2026-05-20,44,1,43,
+date-gap,cumulative_suspected_deaths,Bambu,CD5405ZS01,2026-05-20,,0,,no repo observation on this HDX date
+value-differs,cumulative_suspected_deaths,Mongbalu,CD5405ZS10,2026-05-20,80,3,77,
+date-gap,cumulative_suspected_deaths,Goma,CD6101ZS01,2026-05-19,,0,,no repo observation on this HDX date
+date-gap,cumulative_suspected_deaths,Karisimbi,CD6101ZS02,2026-05-24,,0,,no repo observation on this HDX date
+date-gap,cumulative_suspected_deaths,Kalunguta,CD6107ZS01,2026-05-24,,0,,no repo observation on this HDX date
+date-gap,cumulative_suspected_deaths,Kyondo,CD6107ZS03,2026-05-24,,0,,no repo observation on this HDX date
+date-gap,cumulative_suspected_deaths,Kyondo,CD6107ZS03,2026-05-25,,0,,no repo observation on this HDX date
+date-gap,cumulative_suspected_deaths,Butembo,CD6110ZS01,2026-05-19,,0,,no repo observation on this HDX date
+date-gap,cumulative_suspected_deaths,Katwa,CD6110ZS02,2026-05-19,,0,,no repo observation on this HDX date
+hdx-missing,cumulative_suspected_deaths,Mambasa,CD5403ZS02,2026-05-26,1,,,zone absent from the HDX feed for this metric; latest repo value quoted
+hdx-missing,cumulative_suspected_deaths,Damas,CD5405ZS02,2026-05-30,0,,,zone absent from the HDX feed for this metric; latest repo value quoted
+hdx-missing,cumulative_suspected_deaths,Fataki,CD5405ZS04,2026-05-26,1,,,zone absent from the HDX feed for this metric; latest repo value quoted
+hdx-missing,cumulative_suspected_deaths,Rimba,CD5407ZS07,2026-05-26,4,,,zone absent from the HDX feed for this metric; latest repo value quoted

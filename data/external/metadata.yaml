@@ -1,0 +1,15 @@
+source: "External reference mirrors — third-party feeds snapshotted for reconciliation against this repo's outputs"
+citation: "See the metadata.yaml inside each subfolder (currently hdx/) for the per-feed citation."
+source_url: "https://data.humdata.org/"
+retrieved_on: "2026-06-11"
+license: "Per subfolder; see each subfolder's metadata.yaml. Current contents (hdx/) are CC-BY."
+contact: "see subfolder metadata"
+runtime: none
+status: archive
+notes: |
+  Snapshots of external datasets that publish overlapping indicators, kept so
+  that tools/reconcile_hdx.py (and future reconciliation tools) run against a
+  pinned, reviewable copy rather than a moving remote. These are NOT inputs to
+  the GeoJSON build and have no processed/ outputs — reference only.
+  Subfolders:
+    hdx/  OCHA DRC consolidated Ebola case/death feed from HDX (see hdx/metadata.yaml).
